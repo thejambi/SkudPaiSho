@@ -697,10 +697,10 @@ FirePaiShoController.prototype.getHelpMessageForTile = function(tile) {
 				if (simpleRocks) {
 					message.push("The Rock creates Harmonies along its lines and cannot be moved by a Wheel.");
 				} else {
-					message.push("The Rock creates Harmonies for same-player tiles on horizontal and vertical lines it lies on. A Rock cannot be moved by a Wheel.");
+					message.push("The Rock creates Harmonies on both grid lines it lies on. A Rock cannot be moved by a Wheel.");
 				}
 			} else {
-				message.push("The Rock Rock creates Harmonies along its lines vertical lines it lies on.");
+				message.push("The Rock creates Harmonies on both grid lines it lies on.");
 			}
 		} else if (tileCode === 'W') {
 			heading = "Accent Tile: Wheel";

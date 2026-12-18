@@ -376,10 +376,10 @@ SolitaireController.prototype.addTileSummaryToMessageArr = function(message, til
 				if (simpleRocks) {
 					message.push("The Rock blocks Harmonies and cannot be moved by a Wheel.");
 				} else {
-					message.push("The Rock cancels Harmonies on horizontal and vertical lines it lies on. A Rock cannot be moved by a Wheel.");
+					message.push("The Rock cancels Harmonies on both grid lines it lies on. A Rock cannot be moved by a Wheel.");
 				}
 			} else {
-				message.push("The Rock cancels Harmonies on horizontal and vertical lines it lies on.");
+				message.push("The Rock cancels Harmonies on both grid lines it lies on.");
 			}
 		} else if (tileCode === 'W') {
 			heading = "Accent Tile: Wheel";

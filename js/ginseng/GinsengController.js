@@ -214,7 +214,7 @@ GinsengController.prototype.getDefaultHelpMessageText = function() {
 			+ '<p><strong>1: Movement</strong></p>'
 			+ '<ul>'
 			+ '<li>Each tile is allowed to move within a range of up to 5 spaces.</li>'
-			+ '<li>Tiles are played on the intersections, and may be moved along the horizontal and vertical lines; no diagonal movement allowed.</li>'
+			+ '<li>Tiles are played on the intersections, and may be moved along the grid lines; no diagonal movement allowed.</li>'
 			+ '<li>Furthermore, a tile cannot pass through another; it must navigate around obstructing tiles.</li>'
 			+ '</ul>'
 			+ '<p><strong>2: Capturing</strong></p>'

@@ -613,7 +613,7 @@ export function defineGinsengTilesV2() {
 		],
 		textLines: [
 			"<strong>Movement Phase</strong>",
-			"- Can move unlimited spaces in one direction on the horizontal and vertical lines.",
+			"- Can move unlimited spaces in one direction along a grid line.",
 			"- Can capture.",
 			"",
 			"<strong>Effect Phase</strong>",

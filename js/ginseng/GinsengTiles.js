@@ -548,7 +548,7 @@ GinsengTileInfo.defineGinsengTiles = function() {
 		],
 		textLines: [
 			"<strong>Movement</strong>",
-			"- Can move unlimited spaces in one direction on the horizontal or vertical lines.",
+			"- Can move unlimited spaces in one direction along a grid line.",
 			"- Can capture any tile by movement."
 		]
 	};
